@@ -11,7 +11,7 @@ Included:
 IMPORTANT SETUP BEFORE PUBLISHING
 1. Open app.js in a text editor.
 2. Business WhatsApp number has been configured in app.js.
-3. Owner PIN has been configured in app.js. This is a demo-only client-side PIN, not secure authentication.
+3. Owner PIN is configured in app.js. It is a demo-only client-side PIN, not secure authentication.
 4. Confirm product contents, prices, delivery area and business contact details.
 5. Test the site on mobile using HTTPS after publishing.
 
