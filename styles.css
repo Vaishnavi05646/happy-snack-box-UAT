@@ -651,3 +651,30 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
+
+
+/* UAT hotfix: keep brand artwork small even if older cached styles remain */
+.topbar .brand-logo {
+  display: block !important;
+  width: 44px !important;
+  height: 44px !important;
+  min-width: 44px !important;
+  max-width: 44px !important;
+  max-height: 44px !important;
+  object-fit: contain;
+  flex: 0 0 44px !important;
+}
+footer img {
+  display: block !important;
+  width: 34px !important;
+  height: 34px !important;
+  max-width: 34px !important;
+  max-height: 34px !important;
+  object-fit: contain;
+}
+.hero-visual {
+  width: 100%;
+  max-width: 520px;
+  height: 310px;
+  justify-self: center;
+}
