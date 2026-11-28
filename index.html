@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffbf32">
+  <meta name="description" content="Order Happy Snack Box snack combos for local delivery.">
+  <title>Happy Snack Box</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Happy Snack Box home">
+    <img src="logo.svg" alt="" class="brand-logo">
+    <span>Happy <b>Snack Box</b></span>
+  </a>
+  <div class="top-actions">
+    <button id="installBtn" class="install-btn hidden">Install app</button>
+    <button class="cart-button" id="cartJump" aria-label="Go to cart">Cart <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">LITTLE TREATS · BIG SMILES</span>
+      <h1>Make snack time a <span>happy time!</span></h1>
+      <p>Colourful snack boxes packed with care and delivered to your doorstep.</p>
+      <a class="primary-link" href="#menu">Explore snack boxes <span>→</span></a>
+      <div class="trust-line"><span>✓ Carefully packed</span><span>✓ Local delivery</span></div>
+    </div>
+    <div class="hero-visual" aria-label="Happy Snack Box gift illustration">
+      <div class="sun-disc"></div><div class="hero-gift">🎁</div>
+      <div class="float-note note-top">Packed with care ✨</div>
+      <div class="float-note note-bottom">Yummy treats inside!</div>
+      <span class="spark s1">✦</span><span class="spark s2">✧</span>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="section-heading">
+      <span class="eyebrow">OUR MENU</span>
+      <h2>Choose your happy box</h2>
+      <p>Pick your favourite combo and add it to your cart.</p>
+    </div>
+    <div class="product-grid" id="products"></div>
+  </section>
+
+  <section class="checkout-section" id="checkout">
+    <div class="checkout-title">
+      <div><span class="eyebrow">READY WHEN YOU ARE</span><h2>Your order</h2></div>
+      <span class="cart-count-large" id="checkoutCount">0 items</span>
+    </div>
+    <div id="cartItems" class="cart-items"><div class="empty-cart">Your cart is empty. Add a snack box to get started.</div></div>
+    <div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div>
+    <p class="small-muted">Delivery charges, availability and final total will be confirmed with you on WhatsApp.</p>
+    <form id="orderForm" class="order-form">
+      <div class="field-grid">
+        <label>Your name *<input id="customerName" autocomplete="name" required placeholder="Full name"></label>
+        <label>Mobile number *<input id="customerPhone" type="tel" autocomplete="tel" required placeholder="10-digit number"></label>
+        <label class="full">Delivery address *<textarea id="customerAddress" autocomplete="street-address" required placeholder="House no., street, area, landmark and PIN code"></textarea></label>
+        <label>Payment preference
+          <select id="paymentMethod"><option value="UPI - payment details after confirmation">UPI – payment details after confirmation</option><option value="Cash on delivery - subject to confirmation">Cash on delivery – subject to confirmation</option></select>
+        </label>
+        <label>Preferred delivery
+          <select id="deliverySlot"><option>As soon as possible</option><option>12 PM – 2 PM</option><option>4 PM – 6 PM</option><option>6 PM – 8 PM</option></select>
+        </label>
+        <label class="full">Order notes (optional)<input id="orderNotes" placeholder="Delivery instructions or preferences"></label>
+      </div>
+      <button class="checkout-button" type="submit">Send order on WhatsApp <span>→</span></button>
+      <p class="form-note">Your order is not confirmed until we reply on WhatsApp.</p>
+    </form>
+  </section>
+
+  <section class="admin-section" id="admin">
+    <details>
+      <summary>Business owner: order manager</summary>
+      <div class="admin-panel">
+        <p class="small-muted">This starter version stores manually entered order records only in this browser on this device. Customer orders are sent to your WhatsApp; they do not automatically sync here.</p>
+        <div class="admin-login" id="adminLogin">
+          <label>Owner PIN<input id="adminPin" type="password" inputmode="numeric" placeholder="Enter owner PIN"></label>
+          <button class="secondary-button" id="loginBtn">Unlock</button>
+          <p class="tiny">Starter PIN: 2468. Change it in app.js before publishing.</p>
+        </div>
+        <div id="adminContent" class="hidden">
+          <div class="admin-toolbar"><h3>Orders & deliveries</h3><button class="secondary-button" id="addOrderBtn">+ Add order</button></div>
+          <div id="adminOrders" class="admin-orders"></div>
+          <div id="manualOrderForm" class="manual-form hidden">
+            <h4>Record customer order & assign delivery</h4>
+            <div class="field-grid">
+              <label>Customer name *<input id="manualCustomer" placeholder="Customer name"></label>
+              <label>Customer mobile *<input id="manualPhone" type="tel" placeholder="Customer phone"></label>
+              <label class="full">Customer delivery address *<textarea id="manualAddress" placeholder="House number, street, area, landmark and PIN code"></textarea></label>
+              <label class="full">Order items / details *<textarea id="manualDetails" placeholder="Example: 2 Regular Packs"></textarea></label>
+              <label>Order amount (₹)<input id="manualAmount" type="number" min="0" placeholder="338"></label>
+              <label>Delivery charge (₹)<input id="manualDeliveryFee" type="number" min="0" placeholder="30"></label>
+              <label>Delivery method<select id="manualDeliveryType"><option>Own delivery person</option><option>Third-party delivery service</option></select></label>
+              <label>Delivery person / service<input id="manualRiderName" placeholder="Rider name or service name"></label>
+              <label>Rider / service contact<input id="manualRiderPhone" type="tel" placeholder="Contact number"></label>
+              <label>Delivery status<select id="manualStatus"><option>New</option><option>Confirmed</option><option>Preparing</option><option>Assigned to rider</option><option>Picked up</option><option>Out for delivery</option><option>Delivered</option><option>Cancelled</option></select></label>
+            </div>
+            <button class="secondary-button" id="saveManualBtn" style="margin-top:12px">Save order & delivery</button>
+          </div>
+        </div>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer><img src="logo.svg" alt="" width="32" height="32"><span>Happy Snack Box · Packed with happiness</span></footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
