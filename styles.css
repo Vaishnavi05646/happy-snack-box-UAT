@@ -678,3 +678,22 @@ footer img {
   height: 310px;
   justify-self: center;
 }
+/* Fix full Happy Snack Box image */
+.hero-visual {
+  height: auto !important;
+  min-height: 300px;
+  overflow: visible !important;
+  padding: 10px;
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto !important;
+  max-height: 360px;
+  object-fit: contain !important;
+}
+
+.hero-visual .float-note {
+  display: none;
+}
