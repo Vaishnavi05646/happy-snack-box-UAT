@@ -619,7 +619,7 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 @media (max-width: 760px) {
   .topbar { height: 64px; padding: 0 4%; }
   .brand { font-size: .98rem; gap: 7px; }
-  .brand-logo { width: 38px; height: 38px; }
+  .brand-logo { width: 44px; height: 44px; }
   .top-actions { gap: 6px; }
   .cart-button, .install-btn { padding: 9px 11px; font-size: .82rem; }
   .hero {
@@ -656,13 +656,13 @@ textarea:focus-visible, select:focus-visible, summary:focus-visible {
 /* UAT hotfix: keep brand artwork small even if older cached styles remain */
 .topbar .brand-logo {
   display: block !important;
-  width: 44px !important;
-  height: 44px !important;
-  min-width: 44px !important;
-  max-width: 44px !important;
-  max-height: 44px !important;
+  width: 60px !important;
+  height: 60px !important;
+  min-width: 60px !important;
+  max-width: 60px !important;
+  max-height: 60px !important;
   object-fit: contain;
-  flex: 0 0 44px !important;
+  flex: 0 0 60px !important;
 }
 footer img {
   display: block !important;
