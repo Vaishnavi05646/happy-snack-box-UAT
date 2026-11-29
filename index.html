@@ -24,27 +24,30 @@
 </header>
 
 <main>
-  <section class="hero">
-    <div class="hero-copy">
-      <span class="eyebrow">LITTLE TREATS · BIG SMILES</span>
-      <h1>Make snack time a <span>happy time!</span></h1>
-      <p>Colourful snack boxes packed with care and delivered to your doorstep.</p>
-      <a class="primary-link" href="#menu">Explore snack boxes <span>→</span></a>
-      <div class="trust-line"><span>✓ Carefully packed</span><span>✓ Local delivery</span></div>
+ <section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">VARIETY · FLAVOUR · HAPPINESS</span>
+    <h1>Yummy Tummy, <span>Happy You!</span></h1>
+    <p>One box, many treats! Enjoy chips, cookies, chocolates, pastries, fruits and refreshing drinks — all packed together with love.</p>
+    <a class="primary-link" href="#menu">Explore our happy boxes <span>→</span></a>
+    <div class="trust-line">
+      <span>✓ Something for everyone</span>
+      <span>✓ Freshly packed</span>
     </div>
-    <div class="hero-visual" aria-label="Happy Snack Box gift illustration">
-      <img src="logo.png.jpeg" alt="Happy Snack Box" style="width:100%;height:100%;object-fit:contain;">
-      <div class="float-note note-top">Packed with care ✨</div>
-      <div class="float-note note-bottom">Yummy treats inside!</div>
-      <span class="spark s1">✦</span><span class="spark s2">✧</span>
-    </div>
-  </section>
+  </div>
+  <div class="hero-visual" aria-label="Happy Snack Box treats">
+    <img src="logo.png.jpeg" alt="Happy Snack Box filled with yummy treats" style="width:100%;height:100%;object-fit:contain;">
+    <div class="float-note note-top">A little happiness in every box ✨</div>
+    <div class="float-note note-bottom">So many yummy treats!</div>
+    <span class="spark s1">✦</span><span class="spark s2">✧</span>
+  </div>
+</section>
 
   <section class="section" id="menu">
     <div class="section-heading">
       <span class="eyebrow">OUR MENU</span>
-      <h2>Choose your happy box</h2>
-      <p>Pick your favourite combo and add it to your cart.</p>
+    <h2>A Box Full of Yummy Surprises!</h2>
+<p>Different treats, delicious varieties and happy moments in every box.</p>
     </div>
     <div class="product-grid" id="products"></div>
   </section>
@@ -66,7 +69,13 @@
           <select id="paymentMethod"><option value="UPI - payment details after confirmation">UPI – payment details after confirmation</option><option value="Cash on delivery - subject to confirmation">Cash on delivery – subject to confirmation</option></select>
         </label>
         <label>Preferred delivery
-          <select id="deliverySlot"><option>As soon as possible</option><option>12 PM – 2 PM</option><option>4 PM – 6 PM</option><option>6 PM – 8 PM</option></select>
+          <select id="deliverySlot">
+  <option>As soon as possible</option>
+  <option>Flexible - preferred time to be confirmed</option>
+  <option>12 PM – 2 PM</option>
+  <option>4 PM – 6 PM</option>
+  <option>6 PM – 8 PM</option>
+</select>
         </label>
         <label class="full">Order notes (optional)<input id="orderNotes" placeholder="Delivery instructions or preferences"></label>
       </div>
